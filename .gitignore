@@ -1,0 +1,16 @@
+# Ignore log files
+*.log
+
+# Ignore environment and config files
+.env
+config.php
+
+# Ignore database dumps (if any)
+*.sql
+
+# Ignore IDE/editor folders
+.vscode/
+.idea/
+
+# Ignore XAMPP-related temp folders (optional)
+xampp/tmp/
